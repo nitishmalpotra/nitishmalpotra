@@ -8,7 +8,7 @@ Before this: 7+ years across fintech and the public sector. All places where "sh
 
 I build things to either solve something for me or to understand them properly.
 
-**[eval-library](https://github.com/nitishmalpotra/eval-library)**: A citation-first library of AI eval patterns, built from Lenny's corpus. Copy a pattern, cite the source, ship a more reliable AI feature.
+**[The AI Eval Field Guide](https://github.com/nitishmalpotra/eval-library)**: A citation-first library of AI eval patterns, built from Lenny's corpus. Copy a pattern, cite the source, ship a more reliable AI feature.
 
 **[study_abroad_platform](https://github.com/nitishmalpotra/study_abroad_platform)**: A full-stack AI platform for study-abroad applicants, with SOP review and admit prediction.
 
