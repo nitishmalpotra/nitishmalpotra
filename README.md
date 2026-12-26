@@ -1,8 +1,8 @@
 # Hi, I'm Nitish Malpotra 👋
 
-I'm an AI Product Manager at Lloyds Banking Group, UK. My job is shipping agentic AI inside a bank - an environment where every clever demo eventually has to meet a risk committee. Turns out that's where the interesting problems live: not "can the model do it" but "can you prove it did it safely, every time, with the regulator reading over your shoulder."
+I'm an AI Product Manager at Lloyds Banking Group, based in Bangalore. My job is shipping agentic AI inside a bank - an environment where every clever demo eventually has to meet a risk committee. Turns out that's where the interesting problems live: not "can the model do it" but "can you prove it did it safely, every time, with the regulator reading over your shoulder."
 
-Before this: 7+ years across fintech and the public sector. All places where "ship it safely" was the strategy.
+Before this: fintech lending in India and the UK public sector. All places where "ship it safely" was the strategy.
 
 ## What's here
 
